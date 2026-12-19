@@ -33,6 +33,7 @@
     "podkop-engine": "1.14.9-r33",
     "qca-wifi-scripts": "1-r1",
     "rd15-dev-mode": "1.0-r1",
+    "sing-box-forkop": "1.14.4-r1",
     "ubi-utils": "2.3.0-r1",
     "uboot-envtools": "2025.10-r2",
     "wififw_mount_script": "1-r1",
